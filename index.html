@@ -550,6 +550,124 @@ table.t td:first-child{font-weight:700;color:var(--navy);white-space:nowrap}
   .rbs,.rk-stats{grid-template-columns:repeat(2,1fr)} .rbs .col::before,.rbs-bar,.rbs-root::after{display:none}
   .cost-top,.rk-main{grid-template-columns:1fr}
 }
+
+/* ---------- 加碼：Skill ---------- */
+.sk-win{max-width:1000px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 24px 60px -30px rgba(20,34,58,.45);overflow:hidden}
+.sk-bar{display:flex;align-items:center;gap:7px;padding:12px 18px;background:#F4F6FA;border-bottom:1px solid var(--line)}
+.sk-bar span{width:11px;height:11px;border-radius:50%;background:#D5DBE5}
+.sk-bar b{margin-left:10px;font-size:14.5px;color:var(--muted);font-weight:600}
+.sk-win .sk-chat{position:relative;border:0;border-radius:0;min-height:420px;background:var(--soft)}
+.sk-empty{height:380px;display:flex;align-items:center;justify-content:center;color:#A9B3C2;font-size:17px}
+.sk-think{margin-top:16px;display:inline-flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:12px 18px;color:var(--muted);font-size:15.5px}
+.sk-think i{display:inline-flex;gap:4px}
+.sk-think i b{width:7px;height:7px;border-radius:50%;background:var(--m5);animation:skDot 1s infinite ease-in-out}
+.sk-think i b:nth-child(2){animation-delay:.15s}.sk-think i b:nth-child(3){animation-delay:.3s}
+@keyframes skDot{0%,80%,100%{opacity:.25;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
+.sk-input{padding:14px 18px 12px;border-top:1px solid var(--line);background:#fff}
+.sk-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+.sk-chips > span{font-size:14px;color:var(--muted)}
+.sk-chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 14px;font-size:14.5px;color:var(--ink);transition:border-color .2s,background .2s}
+.sk-chips button:hover{border-color:var(--m5)}
+.sk-chips button.on{background:color-mix(in srgb,var(--m5) 10%,white);border-color:var(--m5);color:#5B3BC4}
+.sk-form{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:16px;padding:6px 6px 6px 18px;transition:border-color .2s}
+.sk-form:focus-within{border-color:var(--m5)}
+.sk-form input{flex:1;border:0;outline:0;font:inherit;font-size:17px;color:var(--ink);background:transparent;padding:10px 0}
+.sk-form input::placeholder{color:#A2ABB9}
+.sk-form button{flex:none;border:0;background:var(--m5);color:#fff;border-radius:12px;padding:11px 20px;font-weight:700;font-size:16px;transition:opacity .2s,transform .2s}
+.sk-form button:hover{transform:translateY(-1px)}
+.sk-form button:disabled{opacity:.45;transform:none}
+.sk-tip{margin-top:8px;font-size:13px;color:#98A2B3}
+.sk-chat .sys{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:14px 18px;font-size:15.5px;color:var(--ink)}
+
+.sk-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px;flex-wrap:wrap}
+.sk-foot .sk-tip{margin:0}
+.sk-prog{display:flex;align-items:center;gap:6px}
+.sk-prog i{width:26px;height:6px;border-radius:3px;background:#E2E7EF}
+.sk-prog i.done{background:var(--m5)}
+.sk-prog i.now{background:color-mix(in srgb,var(--m5) 35%,white)}
+.sk-prog span{font-size:13.5px;color:var(--muted);margin-left:6px}
+.sk-chat .u + .sk-think,.sk-chat .u{margin-top:16px}
+.sk-chat .u:first-child{margin-top:0}
+.sk-chat .a.more{animation:skIn .35s ease}
+.sk-chat .qa{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sk-chat .qa button{border:1.5px solid var(--m5);background:#fff;color:#5B3BC4;border-radius:999px;padding:8px 16px;font-size:15.5px;font-weight:600;transition:background .2s,transform .2s}
+.sk-chat .qa button:hover{background:color-mix(in srgb,var(--m5) 10%,white);transform:translateY(-1px)}
+.sk-chat .qd{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px}
+.sk-chat .qd > span{font-size:15px;color:var(--muted);margin-right:2px}
+.sk-chat .qd button{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--c);background:#fff;color:var(--c);border-radius:12px;padding:7px 14px;font-size:15.5px;font-weight:700;transition:background .2s,color .2s,transform .2s}
+.sk-chat .qd button:hover{background:var(--c);color:#fff;transform:translateY(-1px)}
+.sk-chat .qd button.sug{background:var(--c);color:#fff}
+.sk-chat .qd button small{font-size:12px;font-weight:600;opacity:.9;background:rgba(255,255,255,.25);border-radius:6px;padding:1px 6px}
+.sk-chat .lead2{margin:0 0 10px;font-size:16px}
+.sk-chat .chg{margin:0;padding:0;list-style:none}
+.sk-chat .chg li{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.sk-chat .chg li:last-child{border-bottom:0}
+.sk-chat .chg b{color:var(--navy)}
+.sk-chat .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.sk-chat .two > div{background:var(--soft);border-radius:14px;padding:12px 16px}
+.sk-chat .two b{color:var(--navy)}
+.sk-chat .two ol{margin:6px 0 0;padding-left:20px;font-size:15px}
+.sk-chat .dec{display:flex;gap:16px;flex-wrap:wrap;margin:4px 0 12px;font-size:15.5px;color:var(--muted)}
+.sk-chat .dec span.on{color:var(--navy);font-weight:700}
+.sk-chat .tbl{overflow-x:auto}
+.sk-chat .tbl table{border-collapse:collapse;width:100%;font-size:14px}
+.sk-chat .tbl th{background:var(--navy);color:#fff;font-weight:600;padding:7px 9px;text-align:left;white-space:nowrap}
+.sk-chat .tbl td{border-bottom:1px solid var(--line);padding:7px 9px;vertical-align:top}
+.sk-chat .tbl td:nth-child(-n+3),.sk-chat .tbl td:nth-child(5){white-space:nowrap}
+.sk-chat .cmp td:nth-child(-n+3){white-space:normal}
+.sk-chat .cmp{font-size:15px}
+.sk-chat .cmp td:first-child{color:var(--muted);white-space:nowrap}
+@media (max-width:700px){.sk-chat .two{grid-template-columns:1fr}.sk-chat .chg li{grid-template-columns:1fr}}
+.sk-why{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.sk-io{display:flex;flex-direction:column;gap:6px}
+.sk-io .io{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 22px;box-shadow:var(--shadow);display:grid;grid-template-columns:52px 1fr;column-gap:10px;row-gap:2px}
+.sk-io .io small{grid-row:span 2;align-self:center;font-size:14px;color:var(--c);font-weight:700}
+.sk-io .io b{font-size:19px;color:var(--navy)}
+.sk-io .io span{font-size:15px;color:var(--muted)}
+.sk-io .in{--c:var(--sky)}.sk-io .mid{--c:var(--m2)}.sk-io .out{--c:var(--m5);border-color:color-mix(in srgb,var(--m5) 40%,white)}
+.sk-io .arrow{text-align:center;color:#A9B6C8;font-size:20px;transform:rotate(90deg);line-height:1}
+
+.sk-demo{display:grid;grid-template-columns:340px 1fr;gap:26px;align-items:start}
+.sk-qs{display:flex;flex-direction:column;gap:12px}
+.sk-qs button{text-align:left;border:1px solid var(--line);background:#fff;border-radius:18px;padding:16px 20px;box-shadow:var(--shadow);transition:transform .2s, border-color .2s, box-shadow .2s;font-size:16.5px;line-height:1.55;color:var(--ink)}
+.sk-qs button small{display:block;font-size:13.5px;color:var(--muted);margin-bottom:4px}
+.sk-qs button:hover{transform:translateY(-3px)}
+.sk-qs button.on{border-color:var(--m5);box-shadow:0 0 0 2px var(--m5) inset,var(--shadow)}
+.sk-chat{background:var(--soft);border:1px solid var(--line);border-radius:22px;padding:22px;min-height:520px}
+.sk-chat .u{margin-left:auto;max-width:80%;background:var(--navy);color:#fff;border-radius:18px 18px 4px 18px;padding:12px 18px;font-size:16.5px;width:fit-content}
+.sk-chat .a{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:18px 18px 18px 4px;padding:20px 24px;box-shadow:var(--shadow)}
+.sk-chat .a .hd{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sk-chat .a .hd b{font-size:20px;color:var(--navy)}
+.sk-chat .a .hd .ty{font-size:14px;background:var(--soft);border-radius:999px;padding:3px 12px}
+.sk-chat .verdict{margin-left:auto;color:#fff;background:var(--c);border-radius:12px;padding:6px 14px;font-weight:700;font-size:17px}
+.sk-chat .row{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:16px;opacity:0;animation:skIn .35s ease forwards}
+.sk-chat .row:last-of-type{border-bottom:0}
+.sk-chat .row > span{color:var(--muted);font-size:15px}
+.sk-chat .cond{margin-top:12px;background:color-mix(in srgb,var(--c) 9%,white);border-radius:14px;padding:12px 18px;opacity:0;animation:skIn .35s ease forwards}
+.sk-chat .cond b{color:var(--navy);font-size:15.5px}
+.sk-chat .cond ol{margin:6px 0 0;padding-left:20px;font-size:15.5px}
+.sk-chat .note{margin-top:10px;font-size:14px;color:var(--muted)}
+@keyframes skIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.sk-chat .row,.sk-chat .cond{animation:none;opacity:1}}
+
+.sk-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sk-steps div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);transition:transform .2s}
+.sk-steps div:hover{transform:translateY(-3px)}
+.sk-steps i{font:700 14px var(--num);font-style:normal;color:var(--m5)}
+.sk-steps b{display:block;font-size:18px;color:var(--navy);margin:4px 0}
+.sk-steps span{font-size:15px;color:var(--muted);line-height:1.55}
+
+.sk-rules{display:flex;flex-direction:column;gap:10px}
+.sk-rules div{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:18px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--c);border-radius:14px;padding:14px 20px;box-shadow:var(--shadow)}
+.sk-rules b{color:var(--c);font-size:19px}
+.sk-rules span{font-size:16px}
+
+.sk-use{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sk-use div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.sk-use i{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;background:var(--m5);color:#fff;font:700 16px var(--num);font-style:normal}
+.sk-use b{display:block;font-size:18px;color:var(--navy);margin:10px 0 4px}
+.sk-use span{font-size:15px;color:var(--muted);line-height:1.55}
+@media (max-width:1100px){.sk-why,.sk-demo{grid-template-columns:1fr}.sk-steps,.sk-use{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -1191,6 +1309,69 @@ table.t td:first-child{font-weight:700;color:var(--navy);white-space:nowrap}
   </div>
 </main>
 
+<!-- ======================= 加碼：Skill ======================= -->
+<main class="view" data-route="skill">
+  <div class="banner"><svg class="deco" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g fill="#fff"><g transform="translate(1060 34)" opacity=".95"><use href="#cloud"/></g><g transform="translate(1360 96) scale(.75)" opacity=".85"><use href="#cloud"/></g><g transform="translate(760 18) scale(.55)" opacity=".7"><use href="#cloud"/></g></g>
+      <path d="M960 160 C1060 150 1150 118 1230 76" fill="none" stroke="#9DC2EE" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 12"/>
+      <g transform="translate(1290 64) rotate(-22) scale(.42)"><use href="#plane"/></g>
+      <path d="M0 252 C180 222 300 232 440 244 C600 222 760 212 900 236 C1060 216 1220 222 1360 240 C1460 228 1540 230 1600 236 L1600 300 L0 300 Z" fill="#CFE5D3"/>
+      <path d="M0 272 C220 256 420 264 640 272 C880 262 1120 262 1600 270 L1600 300 L0 300 Z" fill="#B9DBBE"/>
+    </svg><div class="wrap"><div class="crumb"><a data-go="home">首頁</a>／加碼、專案 Skill</div><h1>範疇變更評估 Skill</h1><p>組員只要說一句「要不要加某個功能」，Claude 就會對照整份企劃書，產出一張變更申請單，讓大家先看清楚代價再決定。</p></div><div class="num">AI</div></div>
+  <div class="wrap page">
+    <section class="sk-why">
+      <div>
+        <h2>為什麼做這個</h2>
+        <p class="lead">專案做到一半，常會冒出「這個也加一下吧」的想法。一項一項加上去，時程和工作量就會失控，這叫範疇蔓延。</p>
+        <p class="lead">以前要判斷一個新想法能不能做，得自己翻範疇、WBS、甘特圖、成本、風險、RACI 好幾章對照。現在把企劃書整理成這個 skill 的基準資料，交給 Claude 先算清楚，組員只要看申請單、做決定。</p>
+      </div>
+      <div class="sk-io">
+        <div class="io in"><small>輸入</small><b>一句變更提議</b><span>例如「要不要加機票比價？」</span></div>
+        <div class="arrow">→</div>
+        <div class="io mid"><small>對照</small><b>企劃書基準資料</b><span>17 則使用者故事、23 個工作包、每週負載、限制、成本、13 項風險、RACI</span></div>
+        <div class="arrow">→</div>
+        <div class="io out"><small>輸出</small><b>變更申請單</b><span>影響分析＋建議＋要同步修改的章節＋一列變更紀錄</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>實際試跑</h2>
+      <p class="lead">按「送出」開始評估，之後可以點回覆下方的按鈕追問，或直接按「核准／附條件核准／延到下一版／駁回」做決議並產生變更紀錄。</p>
+      <div class="sk-win">
+        <div class="sk-bar"><span></span><span></span><span></span><b>Claude ・ 範疇變更評估 skill</b></div>
+        <div class="sk-chat" id="sk-chat"><div class="sk-empty">按下送出，開始評估</div></div>
+        <div class="sk-input">
+          <div class="sk-chips" id="sk-chips"></div>
+          <form class="sk-form" id="sk-form"><input id="sk-in" autocomplete="off"><button type="submit" id="sk-send" aria-label="送出">送出 ↑</button></form>
+          <div class="sk-foot"><div class="sk-prog" id="sk-prog"></div><div class="sk-tip">示範畫面：回覆內容為事先依照 skill 流程試跑的結果。</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>評估流程</h2>
+      <p class="lead">每一項判斷都要指回企劃書裡的具體內容：哪個工作包、哪一週、哪條限制、哪一項風險。</p>
+      <div class="sk-steps" id="sk-steps"></div>
+    </section>
+
+    <section>
+      <h2>建議怎麼判斷</h2>
+      <p class="lead">由上往下檢查，採用第一個符合的結果。這只是建議，最後由五位組員簽核決定。</p>
+      <div class="sk-rules" id="sk-rules"></div>
+    </section>
+
+    <section>
+      <h2>組員怎麼使用</h2>
+      <div class="sk-use">
+        <div><i>1</i><b>上傳 skill</b><span>到 claude.ai 的 Settings → Capabilities → Skills，上傳 journeyone-scope-change.zip</span></div>
+        <div><i>2</i><b>說出提議</b><span>在對話裡直接說「要不要加＿＿」「可以拿掉＿＿嗎」，不用特別叫出 skill</span></div>
+        <div><i>3</i><b>開會決議</b><span>拿申請單開會討論，在決議欄勾選並簽核</span></div>
+        <div><i>4</i><b>保存紀錄</b><span>把最後那列變更紀錄貼到組上的變更紀錄表，累積到 AI 知識庫的「經驗回饋」</span></div>
+      </div>
+    </section>
+  </div>
+</main>
+
 <div class="wrap"><div class="pager" id="pager"><button class="pv" id="pv"></button><button class="nx" id="nx"></button></div></div>
 
 <footer><div class="wrap">
@@ -1334,7 +1515,8 @@ const PAGES=[
  {r:'opa',nav:'知識庫',no:'十一',t:'專屬 AI 知識庫',d:'NotebookLM、Gemini、Claude 建置的專案知識庫。',ic:'book',c:'var(--m6)'},
  {r:'rbs',nav:'資源',no:'十二',t:'資源分解結構與 RACI',d:'硬體、AI 工具、資料來源、推薦通路四類資源；RACI 標出各模組誰負責、誰當責。',ic:'layers',c:'var(--m2)'},
  {r:'cost',nav:'成本',no:'十三',t:'成本估計與預算',d:'已知費用 NT$3,150，其餘以免費方案、範例資料與現有設備支應。',ic:'wallet',c:'var(--m3)'},
- {r:'risk',nav:'風險',no:'十四',t:'風險清冊',d:'13 項風險依機率與衝擊分級，各有因應方式與負責人。',ic:'alert',c:'var(--coral)'}
+ {r:'risk',nav:'風險',no:'十四',t:'風險清冊',d:'13 項風險依機率與衝擊分級，各有因應方式與負責人。',ic:'alert',c:'var(--coral)'},
+ {r:'skill',nav:'Skill',no:'加碼',t:'範疇變更評估 Skill',d:'說一句變更提議，Claude 對照企劃書產出變更申請單。',ic:'spark',c:'var(--m5)'}
 ];
 Object.assign(ICONS,{
   star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
@@ -1346,7 +1528,8 @@ Object.assign(ICONS,{
   flag:'<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
   book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7"/>',
   layers:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
-  alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>'
+  alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',
+  spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/>'
 });
 
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -1483,6 +1666,7 @@ function pauseT(){if(!tRun)return;tAcc=elapsed();tRun=false;clearInterval(tInt);
 $('#timer').onclick=()=>tRun?pauseT():startT();
 document.addEventListener('keydown',e=>{
   if(e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.target.closest('input,textarea,[contenteditable]'))return;
   const i=PAGES.findIndex(p=>p.r===route);
   if(e.key==='ArrowRight'&&PAGES[i+1]) go(PAGES[i+1].r);
   else if(e.key==='ArrowLeft'&&PAGES[i-1]) go(PAGES[i-1].r);
@@ -1717,7 +1901,178 @@ document.addEventListener('click',e=>{
     const vis=RISK.filter(rkOk); if(vis.length&&!vis.find(r=>r[0]===rkSel)) rkSel=vis[0][0]; drawRisk(); }
 });
 
-drawRBS(); drawRACI(); drawCost(); drawRisk();
+/* ---------- 加碼：Skill ---------- */
+const VC={'附條件核准':'var(--sky)','駁回':'var(--coral)','延到下一版':'#D9941A','核准':'var(--green)'};
+const SKDEMO=[
+  {t:'老師說要不要加機票比價',q:'老師上課說我們的比價只有飯店有點可惜，要不要加機票比價？',ty:'新增',v:'附條件核准',rows:[
+    ['範疇','擴充 5.0 跨平台比價：新增 US-18 與工作包 5.3 機票比價。若要即時抓真實機票價格，會碰到非專案範圍第 4 項，所以要用範例資料。'],
+    ['時程','估 15 天（比照 3.1 記帳與外幣換算），排在 W10–W12；不動要徑，但跨平台比價模組完成週會從 W8 延到 W12。7.1、7.2 要多測一則故事。'],
+    ['成本','無新增費用，比照飯店使用範例資料。'],
+    ['風險','風險 5（價格資料無法取得）範圍擴大到機票；新增「範例價格可信度」風險。'],
+    ['限制','資料取得、代訂法規：只能用範例資料、只做連結購買。'],
+    ['負責人','R：AI 長（沿用 5.0）；A：企劃書未指定，建議 Master 當責。']],
+   cond:['機票價格一律用範例資料，畫面標示「範例價格」','只做連結購買，不在 App 內訂票','不得延後 6.3 功能分類工具列','找碴長在 W12 前把機票比價加進 7.1 測試清單'],
+   sync:'六、七、八、九、十、十三、十四章'},
+  {t:'受訪者 D 想在 App 裡直接訂房付款',q:'受訪者 D 說如果可以直接在 App 裡訂房付款會更方便，我們要做嗎？',ty:'新增',v:'駁回',rows:[
+    ['範疇','直接碰到非專案範圍第 1 項「在 App 內直接收款、代訂房間或票券」，等於多一個新模組。'],
+    ['時程','估 40 天以上（付款退款比照 2.2 的 25 天，加上訂單管理比照 5.2 的 20 天），W12 前排不進去。'],
+    ['成本','需要金流服務與業者串接費用，專案沒有開發經費。'],
+    ['風險','風險 6（個資）、風險 9（資料外洩）升級；新增「金流錯誤造成使用者損失」，比照風險 1 為五級。'],
+    ['限制','法規限制無法繞過：App 內代訂、收款需符合旅行業法規。也違反預算與資料取得限制。'],
+    ['負責人','不適用；建議由需求長向受訪者 D 說明。']],
+   cond:['保留 5.2.2 連結下單，點一下帶到訂購頁並預先帶入日期與房型','把 D 的需求記進知識庫「經驗回饋」，留給之後評估正式開發時參考'],condT:'可以給受訪者 D 的替代方案',
+   sync:''},
+  {t:'2.2 多人編輯做不出來，改成單人',q:'2.2 多人共同編輯太難了 AI 一直寫不出來，可不可以改成只做單人編輯，再用分享連結給朋友看就好？',ty:'修改（縮小範疇）',v:'附條件核准',rows:[
+    ['範疇','US-08「多人同時編輯會同步更新」無法達成；專案價值「多人即時共編」、對策魚骨「多人協作」都要重新描述。'],
+    ['時程','2.2 原本 25 天、在要徑上；縮成約 5 天後，2.3 可以提前開始，替旅伴協作爭取約 3 週緩衝。'],
+    ['成本','不需即時同步，較容易留在免費方案內。'],
+    ['風險','這正是風險 3 預先寫好的應變方式「以簡化功能應對」；拿掉離線編輯，風險 13 也一併解除。新增「受訪者覺得不能一起改行程」的需求面風險。'],
+    ['限制','不衝突，符合技術限制中「複雜功能先簡化呈現」的做法。'],
+    ['負責人','R：無所長（2.0）；A：企劃書未指定，建議 AI 長當責判斷技術可行性。']],
+   cond:['建議折衷版：保留多人都能編輯，但不做即時同步，改為存檔後重新整理就看到更新；拿掉 2.2.3、2.2.4，估約 12 天','若照原提議只做單人，就要同步修改 US-08、專案價值與 SMART 目標的說法'],
+   sync:'三、六、七、八、九、十、十四章'}
+];
+let skSel=0, skStep=0, skBusy=false;
+const SKKEY=[/機票|航班|飛機/, /付款|付錢|刷卡|直接訂|App 內訂|app內訂|App裡|app裡|金流/i, /多人|單人|共同編輯|2\.2|同步/];
+const DECS=['核准','附條件核准','延到下一版','駁回'];
+const SKLOG=(L,dc)=>`<div class="tbl"><table><tr><th>CR 編號</th><th>日期</th><th>提出人</th><th>變更摘要</th><th>類別</th><th>時程影響</th><th>成本影響</th><th>建議</th><th>決議</th></tr><tr><td>CR-__</td><td>（待填）</td><td>（待填）</td><td>${L.sum}</td><td>${L.ty}</td><td>${L.tm}</td><td>${L.ct}</td><td>${L.sg}</td><td><b>${dc}</b></td></tr></table></div>`;
+const SKBOX=(on)=>`<div class="dec">${DECS.map(x=>`<span class="${x===on?'on':''}">${x===on?'☑':'□'} ${x}</span>`).join('')}</div>`;
+/* 追問與變更紀錄：內容取自三份試跑申請單 */
+const SKMORE=[
+  {q:'核准的話，企劃書要改哪些地方？',
+   h:`<p class="lead2">附條件核准後，企劃書有 7 個章節要同步修改：</p><ul class="chg">
+    <li><b>六、使用者故事</b>新增 US-18（想省機票錢的旅客，選航班日期就看到各平台機票價格）</li>
+    <li><b>七、專案範疇說明</b>交付物與驗收準則的「跨平台比價」加入機票</li>
+    <li><b>八、WBS</b>階層圖與 WBS 字典新增 5.3 機票比價；驗收對照矩陣 5.0 列改為 US-14、US-18</li>
+    <li><b>九、甘特圖</b>新增 5.3（W10–W12）</li>
+    <li><b>十、里程碑圖</b>跨平台比價模組 W1～W8 改為 W1～W12</li>
+    <li><b>十三、成本估計</b>5.0 列改為「訂房與機票價格資料」</li>
+    <li><b>十四、風險清冊</b>風險 5 說明加入機票；新增「範例價格可信度」風險</li></ul>`,
+   L:{sum:'跨平台比價加入機票',ty:'新增',tm:'新增 5.3 約 15 天，排 W10–W12，不動要徑',ct:'無（範例資料）',sg:'附條件核准'},
+   ok:'四項條件請列入追蹤，找碴長在 W12 前確認測試清單。'},
+  {q:'那要怎麼回覆受訪者 D？',
+   h:`<p class="lead2">可以先說明為什麼不做，再提供替代做法。建議由<b>需求長 林思涵</b>說明，因為她負責受訪者對接。</p>
+    <div class="two"><div><b>為什麼不做</b><ol><li>App 內代訂房間、收款要符合旅行業法規，學生專案無法取得資格</li><li>需要金流與業者合作，超出預算與資料取得限制</li><li>會處理付款資料，個資與資料外洩風險明顯升高</li></ol></div>
+    <div><b>替代做法</b><ol><li>保留 5.2.2「標示最低價並連結」，點一下直接帶到訂購頁，並預先帶入日期與房型，減少重新輸入</li><li>把 D 的需求記進 AI 知識庫「經驗回饋」，留給之後評估正式開發時參考</li><li>在 7.2 受訪者試用時當面回應 D</li></ol></div></div>`,
+   L:{sum:'App 內直接訂房付款（受訪者 D）',ty:'新增',tm:'估 40 天以上，W12 前排不進',ct:'需金流與業者串接費用，超出預算',sg:'駁回'},
+   ok:'駁回原因與受訪者 D 的需求，建議一併記錄到 AI 知識庫「經驗回饋」。'},
+  {q:'折衷版和原提議版差在哪？',
+   h:`<div class="tbl"><table class="cmp"><tr><th></th><th>折衷版（建議）</th><th>原提議版</th></tr>
+    <tr><td>做法</td><td>多人都能編輯，存檔後重新整理就看到更新；拿掉 2.2.3、2.2.4</td><td>只有建立者能編輯，旅伴用分享連結查看</td></tr>
+    <tr><td>2.2 工期</td><td>約 12 天（比照 2.3）</td><td>約 5 天（比照 1.2 的單一子項）</td></tr>
+    <tr><td>要徑</td><td>縮短約 2 週</td><td>縮短約 3 週</td></tr>
+    <tr><td>US-08</td><td>驗收條件改為「重新整理後看到更新」</td><td>「多人同時編輯會同步更新」無法達成，要改寫</td></tr>
+    <tr><td>專案價值</td><td>仍保有多人協作</td><td>「多人即時共編」、對策魚骨「多人協作」要重新描述</td></tr>
+    <tr><td>風險</td><td>風險 3 降級、風險 13 解除</td><td>風險 3、13 解除；新增「受訪者覺得不能一起改行程」（四級）</td></tr></table></div>
+    <p class="note">多人協作是專案價值與對策魚骨的核心，也是跟現有 App 的主要差別，所以建議折衷版。</p>`,
+   L:{sum:'2.2 多人共同編輯簡化',ty:'修改',tm:'折衷版：2.2 改約 12 天，要徑縮短約 2 週',ct:'可能略減',sg:'附條件核准（建議折衷版）'},
+   ok:'企劃書要同步修改三、六、七、八、九、十、十四章，並更新要徑說明。'}
+];
+function skDecHtml(dc){
+  const m=SKMORE[skSel], sug=SKDEMO[skSel].v;
+  let lead;
+  if(dc===sug) lead='已填入決議。'+m.ok;
+  else if(dc==='延到下一版') lead=`已填入決議。與 skill 的建議（${sug}）不同，請在會議紀錄寫下理由；這項提議記錄到 AI 知識庫「經驗回饋」，下一版再評估。`;
+  else if(dc==='駁回') lead=`已填入決議。與 skill 的建議（${sug}）不同，請在會議紀錄寫下理由。`;
+  else lead=`已填入決議。與 skill 的建議（${sug}）不同，請在會議紀錄寫下理由，並確認申請單上列出的限制與風險都有對策${dc==='核准'&&sug!=='駁回'?'；原本建議的條件若不採用，也請說明':''}。`;
+  return `<p class="lead2">${lead}</p>${SKBOX(dc)}${SKLOG(m.L,dc)}<p class="note">請把這一列貼到組上的變更紀錄表，編號接續上一筆。</p>`;
+}
+/* 回覆下方的按鈕 */
+function skActs(){
+  if(skStep===1) return `<div class="qa"><button type="button" data-qa="next">${SKMORE[skSel].q}</button></div>`+skDecBar();
+  if(skStep===2) return skDecBar();
+  return `<div class="qa"><button type="button" data-qa="reset">↺ 重新開始</button>${SKDEMO.map((d,i)=>i===skSel?'':`<button type="button" data-skp="${i}">換看：${d.t}</button>`).join('')}</div>`;
+}
+const skDecBar=()=>`<div class="qd"><span>開會決議：</span>${DECS.map(x=>`<button type="button" data-qd="${x}" class="${x===SKDEMO[skSel].v?'sug':''}" style="--c:${VC[x]}">${x}${x===SKDEMO[skSel].v?'<small>skill 建議</small>':''}</button>`).join('')}</div>`;
+function skPh(){
+  const inp=$('#sk-in');
+  if(skStep===0) inp.placeholder=SKDEMO[skSel].q;
+  else if(skStep===1) inp.placeholder=SKMORE[skSel].q;
+  else if(skStep===2) inp.placeholder=`我們開會決定${SKDEMO[skSel].v.replace(/（.*）/,'')}，幫我產生變更紀錄`;
+  else inp.placeholder='示範結束，可以重新開始或換一個提議';
+  $('#sk-send').textContent=skStep>2?'重新開始 ↺':'送出 ↑';
+  $('#sk-prog').innerHTML=[1,2,3].map(n=>`<i class="${n<=skStep?'done':''}${n===skStep+1?' now':''}"></i>`).join('')+`<span>${skStep>2?'三步完成':'第 '+(skStep+1)+' / 3 步'}</span>`;
+}
+function skChips(){
+  $('#sk-chips').innerHTML='<span>換一個提議：</span>'+SKDEMO.map((d,i)=>`<button type="button" data-skp="${i}" class="${i===skSel?'on':''}">${d.t}</button>`).join('');
+  skPh();
+}
+function skReset(i){ skSel=i; skStep=0; $('#sk-chat').innerHTML='<div class="sk-empty">按下送出，開始評估</div>'; skChips(); }
+function skAnswer(d){
+  const c=VC[d.v];
+  return `<div class="a" style="--c:${c}">
+    <div class="hd"><b>變更申請單</b><span class="ty">${d.ty}</span><span class="verdict">建議：${d.v}</span></div>
+    ${d.rows.map((r,k)=>`<div class="row" style="animation-delay:${.08+k*.22}s"><span>${r[0]}</span><div>${r[1]}</div></div>`).join('')}
+    <div class="cond" style="animation-delay:${.08+d.rows.length*.22}s"><b>${d.condT||'條件'}</b><ol>${d.cond.map(x=>`<li>${x}</li>`).join('')}</ol></div>
+    ${d.sync?`<div class="note">若核准，企劃書要同步修改：${d.sync}。完整申請單另含決議簽核欄與一列變更紀錄。</div>`:`<div class="note">完整申請單另含決議簽核欄與一列變更紀錄。</div>`}
+  </div>`;
+}
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* act：'eval'＝評估、'next'＝追問、決議文字＝產生變更紀錄 */
+function skRun(act,typed){
+  if(skBusy) return;
+  const box=$('#sk-chat');
+  $$('.qa,.qd',box).forEach(x=>x.remove());
+  let q, steps, wait, out;
+  if(act==='eval'){
+    q=typed||SKDEMO[skSel].q; box.innerHTML='';
+    steps=['讀取企劃書基準資料','對照範疇與使用者故事','估算時程、檢查要徑','檢查成本、風險與限制']; wait=2300;
+    out=()=>{ box.insertAdjacentHTML('beforeend',skAnswer(SKDEMO[skSel])); skStep=1; };
+  } else if(act==='next'){
+    q=typed||SKMORE[skSel].q; steps=['對照剛才的申請單','整理回覆']; wait=1400;
+    out=()=>{ box.insertAdjacentHTML('beforeend',`<div class="a more" style="--c:${VC[SKDEMO[skSel].v]}">${SKMORE[skSel].h}</div>`); skStep=2; };
+  } else if(act==='none'){
+    q=typed; box.innerHTML=''; steps=['讀取企劃書基準資料']; wait=1200;
+    out=()=>{ box.insertAdjacentHTML('beforeend',`<div class="sys">這是示範畫面，只放了三個事先試跑過的提議。請點下方的提議再送出；想評估其他提議，請在 claude.ai 安裝 skill 後使用。</div>`); skStep=0; };
+  } else {
+    q=typed||`我們開會決定${act}，幫我產生變更紀錄`; steps=['填入決議','產生變更紀錄']; wait=1400;
+    out=()=>{ box.insertAdjacentHTML('beforeend',`<div class="a more" style="--c:${VC[act]}">${skDecHtml(act)}</div>`); skStep=3; };
+  }
+  box.insertAdjacentHTML('beforeend',`<div class="u">${esc(q)}</div>`);
+  const uEl=box.lastElementChild;
+  const toU=()=>window.scrollTo({top:uEl.getBoundingClientRect().top+scrollY-110,behavior:'smooth'});
+  toU();
+  $('#sk-in').value='';
+  skBusy=true; $('#sk-send').disabled=true;
+  box.insertAdjacentHTML('beforeend',`<div class="sk-think"><i><b></b><b></b><b></b></i><span id="sk-st">${steps[0]}…</span></div>`);
+  let k=0; const t=setInterval(()=>{k++; if(k<steps.length) $('#sk-st').textContent=steps[k]+'…';},550);
+  setTimeout(()=>{
+    clearInterval(t); $('.sk-think',box).remove();
+    out();
+    if(act!=='none') box.insertAdjacentHTML('beforeend',skActs());
+    skChips(); skBusy=false; $('#sk-send').disabled=false;
+  },wait);
+}
+function skSend(){
+  if(skBusy) return;
+  if(skStep>2){ skReset(skSel); return; }
+  const typed=$('#sk-in').value.trim();
+  if(typed){
+    const m=SKKEY.findIndex(re=>re.test(typed));
+    if(m>=0&&m!==skSel){ skSel=m; skStep=0; skChips(); return skRun('eval',typed); }
+    if(m<0&&skStep===0) return skRun('none',typed);
+    const d=DECS.slice().sort((a,b)=>b.length-a.length).find(x=>typed.includes(x));
+    if(skStep>=1&&d) return skRun(d,typed);
+  }
+  if(skStep===0) skRun('eval',typed);
+  else if(skStep===1) skRun('next',typed);
+  else skRun(SKDEMO[skSel].v,typed);
+}
+function drawSkill(){ skChips(); }
+$('#sk-form').addEventListener('submit',e=>{e.preventDefault(); skSend();});
+document.addEventListener('click',e=>{
+  const p=e.target.closest('[data-skp]'), a=e.target.closest('[data-qa]'), d=e.target.closest('[data-qd]');
+  if(skBusy) return;
+  if(p){ skReset(+p.dataset.skp); $('#sk-in').focus(); }
+  else if(a){ a.dataset.qa==='reset'?skReset(skSel):skRun('next'); }
+  else if(d){ skRun(d.dataset.qd); }
+});
+const SKSTEPS=[['弄清楚提議','整理成一句話，判斷是新增、修改、刪減或時程調整'],['範疇影響','有沒有碰到非專案範圍；要新增或修改哪些使用者故事、工作包'],['時程影響','比照最接近的工作包估工期，排進哪幾週、會不會動到要徑'],['成本影響','會不會超出免費額度、需要付費'],['風險影響','哪幾項風險升級，有沒有新風險'],['限制衝突','逐一檢查時間、技術、預算、資料取得、法規'],['負責人','依 RACI 建議 R 與 A'],['建議','核准、附條件核准、延到下一版或駁回，並列出要同步修改的企劃書章節']];
+$('#sk-steps').innerHTML=SKSTEPS.map((s,i)=>`<div><i>STEP ${i+1}</i><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+const SKRULES=[['駁回','違反無法繞過的限制（App 內收款代訂、正式上架、即時抓真實價格），或會讓 2/3 結案延後'],['延到下一版','屬於「列為之後的版本」的項目，或第 12 週前排不進去'],['附條件核准','做得到，但要加條件，例如改用範例資料、只做畫面流程、拿掉其他工作項目換時間'],['核准','不碰非專案範圍、不違反限制、排得進空檔、不增加費用']];
+$('#sk-rules').innerHTML=SKRULES.map(r=>`<div style="--c:${VC[r[0]]}"><b>${r[0]}</b><span>${r[1]}</span></div>`).join('');
+
+drawRBS(); drawRACI(); drawCost(); drawRisk(); drawSkill();
 drawFishbone(); drawPairs(); drawIV(); drawUS(); drawWBS(); drawGantt(); drawMiles(); drawApp(); drawTeam(); icons();
 tiltOn($$('.tile,.stat,.value .card,.feat,.quote,.rule,.name .card,.opa-side .card'));
 setTimeout(takeoff,900);
